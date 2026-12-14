@@ -1,18 +1,15 @@
-# Velorocs starter website
+# Velorocs Homepage — revised mockup implementation
 
-This is a responsive static website starter for Velorocs, using the brand's black/red/white identity and slogan.
+Responsive static homepage based on the supplied premium black/red mockup. Uses a stylized pickup illustration with no visible automaker name, emblem, grille badge, or branded vehicle marks.
 
-## Preview locally
-1. Unzip the folder.
-2. Open `index.html` in a modern browser. For best results, use a local server such as VS Code Live Server.
+## Preview
+Open `index.html` in a browser, or use VS Code Live Server.
 
 ## Before publishing
-- Replace the stylized CSS hero/product illustrations with approved real Velorocs product and vehicle photos.
-- Replace `REPLACE_WITH_SUPPORT_EMAIL` with the actual customer support address.
-- Add verified Amazon product URLs to each product CTA.
-- Confirm every vehicle fitment, year range, trim, cab configuration, SKU, material claim and warranty statement. The fit finder currently contains only a draft demo for F-150 SuperCrew 2021–2026 and does not confirm fitment for other applications.
-- Add Privacy Policy, Terms, warranty and returns/support content as appropriate.
-- Add analytics, SEO metadata, accessibility review and domain/hosting configuration before launch.
+- Replace the CSS illustration with licensed/approved photography of a generic unbadged vehicle and real Velorocs liners for a premium production result.
+- Add verified fitment records, actual Amazon product URLs, and customer support email.
+- Review product claims, warranty wording, privacy policy, terms, accessibility, and mobile rendering.
+- The fitment form is currently a visual/demo interaction and does not yet return live product data.
 
-## Deployment
-This static starter can be deployed to Vercel, Netlify, or standard web hosting. It does not currently include a CMS, ecommerce checkout, backend, inventory system, or live Amazon integration.
+## Deploy to GitHub/Vercel
+Upload `index.html`, `styles.css`, `script.js`, and this README to the root of your `velorocs-website` GitHub repository (replace the existing files), commit the changes, then let Vercel redeploy from the connected repository.
