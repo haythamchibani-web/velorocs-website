@@ -8,3 +8,9 @@ header{min-height:104px;height:auto;padding-top:10px;padding-bottom:10px}
 .brand img{width:235px;height:90px;object-fit:contain}
 @media(max-width:900px){header{min-height:96px}.brand img{width:205px;height:82px}}
 @media(max-width:650px){header{height:78px;min-height:78px;padding:0 5%}.brand img{width:180px;height:70px}nav{top:78px}}
+
+/* Make Velorocs brand logo much more prominent */
+header{min-height:128px;padding-top:12px;padding-bottom:12px}
+.brand img{width:300px;height:108px;object-fit:contain}
+@media(max-width:900px){header{min-height:115px}.brand img{width:260px;height:98px}}
+@media(max-width:650px){header{height:88px;min-height:88px;padding:0 4%}.brand img{width:220px;height:82px}nav{top:88px}}
