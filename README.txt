@@ -1,0 +1,1 @@
+Velorocs responsive static website. Preview index.html. Deploy the complete folder contents to your static hosting/Vercel project. Your supplied images and logo are included as optimized WebP files in assets/. Vehicle picker is a demo only, not a verified fitment database or checkout. Please confirm all product claims and exact fitments before public launch.
