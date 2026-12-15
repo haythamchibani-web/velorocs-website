@@ -33,3 +33,11 @@ header .brand img{display:none}
 header .brand:before{content:'VELOROCS';font-size:clamp(34px,4vw,58px);font-weight:950;letter-spacing:2px;font-style:italic;color:#111}
 header .brand:after{content:'BUILT TO PROTECT. BUILT TO LAST.';font-size:11px;font-weight:800;letter-spacing:3px;margin-top:8px;color:#e90012}
 @media(max-width:650px){header .brand{min-width:0}header .brand:before{font-size:30px;letter-spacing:1px}header .brand:after{font-size:7px;letter-spacing:1.3px;margin-top:5px}}
+
+/* Actual transparent logo asset in header/footer; override previous text fallback */
+header .brand{display:flex;align-items:center;justify-content:flex-start;min-width:0;line-height:normal}
+header .brand img{display:block;width:340px;height:112px;object-fit:contain}
+header .brand:before,header .brand:after{content:none!important;display:none!important}
+footer>img{width:250px;max-height:105px;object-fit:contain}
+@media(max-width:1100px){header .brand img{width:290px;height:100px}}
+@media(max-width:650px){header .brand img{width:220px;height:80px}footer>img{width:200px}}
